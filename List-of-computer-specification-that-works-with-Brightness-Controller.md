@@ -1,13 +1,13 @@
 * 1st Rig
 
   - Monitor: LG 27UD68-W 4K display connect with DisplayPort.
-  - GPU: NVIDIA Geforce GTX 970 & NVIDIA Geforce GTX 1080 Ti
+  - GPU: NVIDIA GeForce GTX 970 & NVIDIA GeForce GTX 1080 Ti
   - OS: Windows 10 version 1809
 
 * 2nd Rig
 
   - Monitor: 49” QLED Gaming Monitor CHG90 display connect with DisplayPort.
-  - GPU: NVIDIA Geforce GTX 1070
+  - GPU: NVIDIA GeForce GTX 1070
   - OS: Windows 10 version 1809
 
 * 3rd Rig
