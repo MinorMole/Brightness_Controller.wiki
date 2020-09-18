@@ -2,7 +2,7 @@
 
   - Monitor: LG 27UD68-W 4K display connect with DisplayPort.
   - GPU: NVIDIA GeForce GTX 970 & NVIDIA GeForce GTX 1080 Ti
-  - OS: Windows 10 version 1809
+  - OS: Windows 10 version 2004
 
 * 2nd Rig
 
